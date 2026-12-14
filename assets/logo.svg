@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="200" viewBox="0 0 360 200" role="img" aria-label="Logo do ARA 449 Trena: caixa de trena amarela com a fita estendida sobre a planta">
+  <rect width="360" height="200" fill="#dcebf2"/>
+  <g stroke="#b9d2df" stroke-width="1">
+    <path d="M20 0v200M40 0v200M60 0v200M80 0v200M100 0v200M120 0v200M140 0v200M160 0v200M180 0v200M200 0v200M220 0v200M240 0v200M260 0v200M280 0v200M300 0v200M320 0v200M340 0v200"/>
+    <path d="M0 20h360M0 40h360M0 60h360M0 80h360M0 100h360M0 120h360M0 140h360M0 160h360M0 180h360"/>
+  </g>
+  <rect x="24" y="128" width="312" height="52" fill="#eaf4f9" stroke="#17384a" stroke-width="5"/>
+  <line x1="128" y1="128" x2="128" y2="180" stroke="#17384a" stroke-width="4"/>
+  <line x1="232" y1="128" x2="232" y2="180" stroke="#17384a" stroke-width="4"/>
+  <g font-family="Georgia, serif" font-size="17" font-weight="bold" fill="#17384a" text-anchor="middle">
+    <text x="76" y="161">EE</text>
+    <text x="180" y="161">ALI</text>
+    <text x="284" y="161">SE</text>
+  </g>
+  <rect x="24" y="86" width="238" height="30" rx="4" fill="#f5c518" stroke="#8a6d00" stroke-width="2"/>
+  <g stroke="#4a3d00" stroke-width="1">
+    <path d="M44 116v-8M64 116v-12M84 116v-8M104 116v-12M124 116v-8M144 116v-12M164 116v-8M184 116v-12M204 116v-8M224 116v-12M244 116v-8"/>
+  </g>
+  <g font-family="monospace" font-size="12" fill="#4a3d00">
+    <text x="28" y="102">0</text>
+    <text x="80" y="102">10</text>
+    <text x="140" y="102">20</text>
+    <text x="200" y="102">30</text>
+  </g>
+  <rect x="262" y="58" width="76" height="76" rx="16" fill="#2b2b2b" stroke="#111111" stroke-width="3"/>
+  <circle cx="300" cy="96" r="26" fill="none" stroke="#f5c518" stroke-width="5"/>
+  <text x="300" y="103" font-family="monospace" font-size="17" font-weight="bold" fill="#f5c518" text-anchor="middle">5 m</text>
+  <path d="M52 58a34 30 0 0 1 68 0z" fill="#f5c518" stroke="#8a6d00" stroke-width="3"/>
+  <rect x="40" y="56" width="92" height="10" rx="5" fill="#e8a812" stroke="#8a6d00" stroke-width="3"/>
+  <text x="180" y="38" font-family="Georgia, serif" font-size="25" font-weight="bold" fill="#17384a" text-anchor="middle">ARA 449 · Trena</text>
+</svg>
